@@ -1,20 +1,20 @@
 {
-  "name": "pytweening",
-  "package": "pytweening",
-  "version": "1.0.0",
-  "title": "مكتبة pytweening — مكتبة pytweening للغة APL للغة APL",
-  "description": "مكتبة pytweening للغة APL. كلمات عربية للغة APL تلف حزمة pytweening.",
-  "entry": "pytweening_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytweening"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytweening"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytweening"
+ "name": "pytweening",
+ "package": "pytweening",
+ "version": "1.0.0",
+ "title": "مكتبة pytweening للغة APL",
+ "description": "مكتبة pytweening للغة APL. كلمات عربية للغة APL تلف حزمة pytweening.",
+ "entry": "pytweening_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytweening"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytweening"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytweening"
 }
