@@ -3,7 +3,7 @@
  "package": "pytweening",
  "version": "1.0.0",
  "title": "مكتبة pytweening للغة APL",
- "description": "مكتبة pytweening للغة APL. كلمات عربية للغة APL تلف حزمة pytweening.",
+ "description": "دوال تخفيف الحركة بأسماء عربية: المرونة والارتداد والخطية.",
  "entry": "pytweening_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
