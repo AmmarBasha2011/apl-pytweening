@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pytweening للغة APL
 
 مكتبة pytweening للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytweening`.
